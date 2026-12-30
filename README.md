@@ -27,7 +27,7 @@
 
 ### Проекты
 
-- **Freelance Search Bot** — Telegram-бот для поиска подходящих фриланс-заказов по заданным параметрам. Исходный код пока не опубликован.
+- **[Freelance Search Bot](https://github.com/Dsdvark13/freelance-search-bot)** — Telegram-бот и Mini App для поиска заказов по навыкам. Python, SQLite, HTML/CSS/JavaScript, Docker; 90 автоматических тестов. Исходный код опубликован.
 - **Python Practice** — учебные задачи, алгоритмы и небольшие консольные приложения. Репозиторий готовится.
 
 Сейчас продолжаю углублять знания Python, backend-разработки и проектирования приложений.
@@ -51,7 +51,7 @@ I'm developing my Python skills and building practical tools to automate everyda
 
 ### Projects
 
-- **Freelance Search Bot** — A Telegram bot that finds freelance opportunities based on configurable filters. Source code is not yet published.
+- **[Freelance Search Bot](https://github.com/Dsdvark13/freelance-search-bot)** — A Telegram bot and Mini App for matching freelance listings by skill. Python, SQLite, HTML/CSS/JavaScript, Docker; 90 automated tests. Source code is public.
 - **Python Practice** — Coding exercises, algorithms, and small command-line applications. Repository in preparation.
 
 I am currently expanding my knowledge of Python, backend development, and application design.
