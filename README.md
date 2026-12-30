@@ -1,16 +1,57 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Dsdvark13/Dsdvark13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Dsdvark13
 
-Here are some ideas to get you started:
+**Python · Telegram Bots · Automation**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Русский](#русский) · [English](#english) · [Репозитории / Repositories](https://github.com/Dsdvark13?tab=repositories)
+
+</div>
+
+---
+
+## Русский
+
+### Привет!
+
+Я развиваюсь в Python-разработке и создаю практические инструменты для автоматизации повседневных задач. Мне особенно интересны Telegram-боты, обработка данных и интеграция сервисов через API.
+
+### Направления
+
+| Область | Что я изучаю и применяю |
+| --- | --- |
+| Python | Скрипты, алгоритмы, работа с файлами и данными |
+| Telegram | Боты, команды, уведомления и автоматизация |
+| Web | Основы HTML, CSS, JavaScript и HTTP API |
+| Инструменты | Git, GitHub, VS Code |
+
+### Проекты
+
+- **Freelance Search Bot** — Telegram-бот для поиска подходящих фриланс-заказов по заданным параметрам. Исходный код пока не опубликован.
+- **Python Practice** — учебные задачи, алгоритмы и небольшие консольные приложения. Репозиторий готовится.
+
+Сейчас продолжаю углублять знания Python, backend-разработки и проектирования приложений.
+
+---
+
+## English
+
+### Hello!
+
+I'm developing my Python skills and building practical tools to automate everyday tasks. I'm particularly interested in Telegram bots, data processing, and API integrations.
+
+### Areas of focus
+
+| Area | What I study and apply |
+| --- | --- |
+| Python | Scripts, algorithms, file and data processing |
+| Telegram | Bots, commands, notifications, and automation |
+| Web | HTML, CSS, JavaScript, and HTTP API fundamentals |
+| Tools | Git, GitHub, VS Code |
+
+### Projects
+
+- **Freelance Search Bot** — A Telegram bot that finds freelance opportunities based on configurable filters. Source code is not yet published.
+- **Python Practice** — Coding exercises, algorithms, and small command-line applications. Repository in preparation.
+
+I am currently expanding my knowledge of Python, backend development, and application design.
